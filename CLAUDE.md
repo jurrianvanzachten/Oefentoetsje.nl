@@ -57,6 +57,16 @@ src/
 @.claude/rules/ai-pipeline.md
 @.claude/rules/security.md
 
+## Getting Started (new team member)
+
+```bash
+git clone https://github.com/jurrianvanzachten/Oefentoetsje.nl.git
+cd Oefentoetsje.nl
+git config core.hooksPath .githooks    # Enable auto-push after commits
+npm install
+cp .env.example .env.local             # Fill in your keys
+```
+
 ## Development Commands
 
 ```bash
